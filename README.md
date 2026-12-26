@@ -110,7 +110,7 @@ The three tools that spend credits answer the first call with the price and a qu
 
 ## Pricing
 
-The brief, the check and the specs are free. Making and correcting images from a chat is part of the Studio plan ($99 a month, 300 thumbnails). A thumbnail is 10 credits, 4K or a second take counts double, three to test is 30, the same as in the web app. See [the plans](https://www.thumbnailmaker.so/pricing).
+The brief, the check and the specs are free. Making and correcting images from a chat works on every plan, from Starter at $12 a month (40 thumbnails), and with one-time credit packs from $5; three to test needs Pro or Studio. A thumbnail is 10 credits, 4K or a second take counts double, three to test is 30, the same as in the web app. See [the plans](https://www.thumbnailmaker.so/pricing).
 
 ## Support
 
